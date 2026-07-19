@@ -1,16 +1,44 @@
-# React + Vite
+<h1 align="center">Jadwal Kuliah 📅</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" alt="Status">
+  <img src="https://img.shields.io/badge/Framework-React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Build_Tool-Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+</p>
 
-Currently, two official plugins are available:
+Aplikasi ringan untuk memantau jadwal kuliah.
+> **Dibuat khusus untuk piti.** 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<p align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Vite-B73BFE?style=flat-square&logo=vite&logoColor=FFD62E" alt="Vite">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
-## Expanding the ESLint configuration
+## 🚀 Quick Start
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Buka terminal dan jalankan perintah berikut untuk mencoba secara lokal:
+
+```bash
+# 1. Clone repository
+git clone https://github.com/4RGY/jadwal_kuliah.git
+cd jadwal_kuliah
+
+# 2. Install dependencies
+npm install
+
+# 3. Jalankan development server
+npm run dev
+```
+
+## ⚙️ Skrip Tersedia
+
+Di dalam folder proyek, Anda dapat menjalankan:
+
+- `npm run dev`: Menjalankan aplikasi dalam mode pengembangan. Buka [http://localhost:5173](http://localhost:5173) untuk melihatnya di browser. Halaman akan dimuat ulang jika Anda mengedit kodenya.
+- `npm run build`: Membangun aplikasi untuk produksi ke folder `dist`. Ini mem-bundle React dan mengoptimalkan build untuk performa terbaik.
+- `npm run lint`: Menjalankan ESLint untuk mengecek potensi eror di kodingan.
